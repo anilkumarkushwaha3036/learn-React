@@ -1,0 +1,16 @@
+.navbar{
+    background-color: aqua;
+}
+
+.card{
+width: 200px;
+border-radius: 3px;
+margin: 15px;
+padding: 5px;
+border: 2px solid rgb(6, 6, 6);
+background-color: rgb(255, 255, 255);
+}
+.parent{
+    padding: 10px;
+    display: flex;
+}
